@@ -2,4 +2,4 @@
 Contributors
 ============
 
-* JinYu.Zhang <siegesailor@gmail.com>
+* Jin Yu Zhang <siegesailor@gmail.com>
